@@ -27,6 +27,16 @@ CacheManager.ApexTransaction.put(
 User currentUser = (User) CacheManager.ApexTransaction.get(UserInfo.getUserId());
 ```
 
+## AI Skills
+
+Skills that teach AI coding agents (Claude Code, Cursor, Codex, GitHub Copilot) which cache to use, how to name keys and when to clear old data:
+
+```bash
+npx skills add beyond-the-cloud-dev/cache-manager
+```
+
+The files are in [`skills`](./skills). Read more in the [documentation](https://cachemanager.beyondthecloud.dev/ai-skills).
+
 ## Documentation
 
 Visit the [documentation](https://cachemanager.beyondthecloud.dev/) to view the full documentation.
